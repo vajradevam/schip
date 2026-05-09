@@ -1,0 +1,6 @@
+profile = schip-modern
+cycles_per_second = 700
+scale = 8
+foreground = #FFFFFF
+background = #101820
+rewind = true
