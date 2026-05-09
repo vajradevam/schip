@@ -89,3 +89,10 @@ rewind = true
 ```
 
 The `.ch8` file stays unchanged.
+
+## License
+
+This emulator is GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+Bundled test ROMs are from Timendus' CHIP-8 test suite and are GPL-3.0. See
+[roms/LICENSE.Timendus-chip8-test-suite.txt](roms/LICENSE.Timendus-chip8-test-suite.txt).
